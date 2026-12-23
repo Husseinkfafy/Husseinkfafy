@@ -5,11 +5,10 @@
   Deep Learning (DL), and Operations Research</strong>.
 </p>
 
-<p align="center">
+<p align="left">
   I enjoy exploring intelligent algorithms, building machine learning models,
   and solving complex problems through optimization and data-driven approaches.
 </p>
----
 <p align="center">
   <a href="https://www.linkedin.com/in/hussein-kfafy677/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
