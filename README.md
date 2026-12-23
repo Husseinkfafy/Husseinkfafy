@@ -55,7 +55,7 @@
 
 ---
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Husseinkfafy&show_icons=true&theme=github_dark&hide_border=true" alt="Hussein's GitHub stats" />
@@ -63,7 +63,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Husseinkfafy&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-</p>
+</p> -->
 
 
 
