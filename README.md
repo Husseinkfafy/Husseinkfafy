@@ -1,45 +1,56 @@
-# Hi, I'm Hussein 👋
+<h1 align="center">Hi, I'm Hussein 👋</h1>
 
-I'm passionate about **Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL)**, with a strong interest in **Operations Research and Optimization**.
+<p align="center">
+  I'm passionate about <strong>Artificial Intelligence (AI), Machine Learning (ML),
+  Deep Learning (DL), and Operations Research</strong>.
+</p>
 
-I enjoy exploring intelligent algorithms, building machine learning models, and solving complex problems through data-driven approaches.
+<p align="center">
+  I enjoy exploring intelligent algorithms, building machine learning models,
+  and solving complex problems through optimization and data-driven approaches.
+</p>
 
 ---
 
-## Programming Languages
+## 🧰 Technical Skills
 
-![Programming Languages](https://skillicons.dev/icons?i=python,cpp,dart&theme=dark)
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pillow-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
 
-## Machine Learning & Deep Learning
+---
 
-![TensorFlow](https://skillicons.dev/icons?i=tensorflow&theme=dark)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+## 📊 GitHub Stats
 
-## Computer Vision & Natural Language Processing
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Husseinkfafy&show_icons=true&theme=github_dark&hide_border=true" alt="Hussein's GitHub stats" />
+</p>
 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge)
-![Pillow](https://img.shields.io/badge/Pillow-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Husseinkfafy&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+</p>
 
-## Databases
-
-![Databases](https://skillicons.dev/icons?i=mysql&theme=dark)
-
-## Tools & Technologies
-
-![Tools & Technologies](https://skillicons.dev/icons?i=git,github,vscode,docker,anaconda,jupyter&theme=dark)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-
-## Data Analysis
-
-![Data Analysis](https://skillicons.dev/icons?i=numpy,pandas,matplotlib,seaborn&theme=dark)
-
-## Web & Mobile Development
-
-![Web & Mobile Development](https://skillicons.dev/icons?i=fastapi,flutter&theme=dark)
-
-## Business Intelligence
-
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 
